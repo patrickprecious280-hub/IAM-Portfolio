@@ -1,0 +1,43 @@
+TechNova Solutions Ltd.
+
+Project 02: Access-Control Testing Results
+
+1. Project Overview
+
+This document records the access-control testing performed using Keycloak for TechNova Solutions Ltd.
+
+The objective was to verify that users receive access to resources based on their assigned roles.
+
+2. Test Environment
+
+- Identity and Access Management Platform: Keycloak
+- Client: Employee Portal
+- Access Control Model: Role-Based Access Control (RBAC)
+- Policy: Manager Only Policy
+- Protected Resource: Manager Reports
+
+3. Test Cases
+
+User| Assigned Role| Resource| Expected Result| Actual Result
+David Williams| Manager| Manager Reports| Permit| Permit
+Mary Johnson| Employee| Manager Reports| Deny| Deny
+
+4. Test Results
+
+Test 1: Manager Access
+
+David Williams was assigned the Manager role. When access to Manager Reports was tested, Keycloak returned Permit.
+
+Test 2: Employee Access
+
+Mary Johnson was assigned the Employee role. When access to Manager Reports was tested, Keycloak returned Deny.
+
+5. Conclusion
+
+The access-control tests demonstrated that the Manager Only Policy correctly distinguishes between users with Manager and Employee roles.
+
+The results confirm the practical implementation of role-based access control and resource protection using Keycloak.
+
+6. Project Status
+
+Completed practical configuration and access-control testing.
