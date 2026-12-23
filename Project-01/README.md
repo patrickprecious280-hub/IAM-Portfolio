@@ -1,43 +1,63 @@
-Employee Identity and Access Management
+Employee Identity and Access Management (IAM)
 
 Project Overview
 
-Company: TechNova Solutions Ltd.
+This project demonstrates the implementation of basic Identity and Access Management (IAM) processes for a fictional organisation, TechNova Solutions Ltd.
 
-Project Type: Identity and Access Management (IAM)
+Project Objective
 
-Objective
-
-To demonstrate how an organisation manages employee identities and controls access to company resources.
+To demonstrate how an organisation creates, manages, secures, and controls employee identities and access to company resources.
 
 Project Scope
 
-- Creating employee identities.
-- Managing employee user accounts.
-- Assigning access permissions.
-- Managing employee role changes.
-- Disabling accounts for departing employees.
-- Maintaining access records and documentation.
+- Employee identity creation and management.
+- User account administration.
+- Role-Based Access Control (RBAC).
+- Employee access assignment.
+- Access reviews and permission management.
+- Account deactivation for departing employees.
+- Maintenance of access records.
 
-Tools Used
+IAM Roles
 
-- Microsoft Excel
-- Windows File Explorer
-- GitHub
+The project uses the following roles:
 
-Project Evidence
+- Employee
+- IT Administrator
+- Manager
 
-This project includes:
+Tools and Technologies
 
-- Screenshots documenting project activities.
-- Access logs.
-- Project documentation.
+- Keycloak – Identity and Access Management practice environment.
+- Docker Desktop – Local development environment.
+- Microsoft Excel – Access record management.
+- GitHub – Project documentation and portfolio hosting.
 
-Key Learning Outcomes
+Security Controls Demonstrated
 
-- Understanding employee identity lifecycle management.
-- Understanding access control and permissions.
-- Understanding the importance of maintaining access records.
-- Understanding account management procedures.
+- Role-based access control.
+- Password policy configuration.
+- Brute-force protection.
+- Session management.
+- User account administration.
+- Access restriction and permission testing.
 
-Project Status: In Progress
+Project Structure
+
+- "Screenshots/" – Evidence of practical IAM activities.
+- "Documentation/" – Project documentation and procedures.
+- "Access-Logs/" – Sample employee access records.
+
+Learning Outcomes
+
+- Understanding identity lifecycle management.
+- Applying role-based access control.
+- Managing user accounts and permissions.
+- Understanding basic IAM security controls.
+- Documenting access management activities.
+
+Conclusion
+
+This project demonstrates practical beginner-level IAM skills and an understanding of how organisations manage employee identities and protect access to company resources.
+
+Project Status: Completed
